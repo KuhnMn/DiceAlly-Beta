@@ -1,4 +1,4 @@
-DiceAlly 2.33.1-beta.1 — Third-party notices
+DiceAlly 2.33.2-beta.1 — Third-party notices
 
 ------------------------------------------------------------------------
 
